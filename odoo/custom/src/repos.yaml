@@ -15,7 +15,7 @@
     origin: https://oauth2:$GITLAB_TOKEN@gitlab.com/trilambda/ecua_contabilidad.git
   target: origin $ODOO_VERSION
   merges:
-    - origin 49edc81d14a3ed6d9f1af71d5a181dbfac648547
+    - origin 34d4a3a719aa7125735c6f3763c17ade4853efbd
 
 ./ecuadorenlinea:
   defaults:
