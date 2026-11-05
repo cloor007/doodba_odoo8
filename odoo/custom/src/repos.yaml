@@ -42,7 +42,7 @@
     origin: https://oauth2:$GITLAB_TOKEN@gitlab.com/trilambda/aldelo_conector.git
   target: origin $ODOO_VERSION
   merges:
-    - origin 74cb4e7ae810fcd20c8b571b90011154de211381
+    - origin 139da163ecc7ec2dff4c88078e2d4def3d81c07e
     
 ./aldelo_pedidos_web:
   defaults:
