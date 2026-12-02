@@ -15,7 +15,7 @@
     origin: https://oauth2:$GITLAB_TOKEN@gitlab.com/trilambda/ecua_contabilidad.git
   target: origin $ODOO_VERSION
   merges:
-    - origin 34d4a3a719aa7125735c6f3763c17ade4853efbd
+    - origin fe4914c45f89f16a8d0a344d192dd20026d41c1c
 
 ./ecuadorenlinea:
   defaults:
@@ -42,7 +42,7 @@
     origin: https://oauth2:$GITLAB_TOKEN@gitlab.com/trilambda/aldelo_conector.git
   target: origin $ODOO_VERSION
   merges:
-    - origin 139da163ecc7ec2dff4c88078e2d4def3d81c07e
+    - origin 940e35eb6768313f27e92d0d05d0e5d27c6af0dd
     
 ./aldelo_pedidos_web:
   defaults:
